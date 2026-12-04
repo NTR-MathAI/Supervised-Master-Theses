@@ -14,7 +14,11 @@ Academic portfolio of supervised Master's theses in Mathematics, Statistics, Dat
 ### Universidad Alfonso X el Sabio (UAX)
 
 #### [Máster Universitario en Inteligencia Artificial](https://www.uax.com/titulaciones/master-inteligencia-artificial)
-
+| Student | Title | Repository | Status |
+|---|---|---|---|
+| Yaiza F. Peñuelas Morales | Implementación y diseño de un chatbot educativo basado en inteligencia artificial con respuestas fundamentadas en material docente | [Repository](https://github.com/yyyyyyfp/TFM-Master-IA) | Defended (Nov. 2026) |
+| Alejandro Matos Caballero | Predicción de tendencias de mercado bajo ruido extremo: Un estudio de ablación sobre etiquetado, función de pérdida y abstención | [Repository](https://github.com/amatosc/uax-muia-tfm) | In progress |
+| Iván Monreal Gil | Estilización bidimensional automática de vídeo de acción real mediante modelos de difusión de vídeo | [Repository](https://github.com/IvanMonreal/Skizo-Suite-TFM ) | In progress |
 ---
 
 ## Research Areas
